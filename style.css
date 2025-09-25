@@ -1,0 +1,35 @@
+/* General Styling */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Main App Headers */
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* Custom Containers for a modern look */
+[data-testid="stVerticalBlock"] > [style*="flex-direction: column;"] > [data-testid="stVerticalBlock"] {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    padding: 1rem 1rem;
+    background-color: #1E1E1E;
+}
+
+/* Button Styling */
+[data-testid="stButton"] > button {
+    border-radius: 0.3rem;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+[data-testid="stButton"] > button:hover {
+    border-color: #00A9FF;
+    color: #00A9FF;
+}
+
+/* Tab Styling */
+[data-testid="stTabs"] button[aria-selected="true"] {
+    background-color: #1E1E1E;
+}
